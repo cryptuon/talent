@@ -21,7 +21,7 @@ Jenkins MCP to streamline workflows.
 - [cryptuon tesseract 46](https://github.com/cryptuon/tesseract/pull/46)
 - [cryptuon tesseract 53](https://github.com/cryptuon/tesseract/pull/53)
 - [cryptuon evmore](https://github.com/cryptuon/evmore/pull/26)
-- [App that displays pharma med tech news](https://play.google.com/store/apps/details?id=com.pharmamedtech.newsdigest) 
+- [Android App to display pharma med tech news](https://play.google.com/store/apps/details?id=com.pharmamedtech.newsdigest) 
 
 ## Experience
 
