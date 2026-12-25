@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import io
+import re
 import shutil
 import sys
 import tempfile
@@ -260,11 +261,16 @@ class Index(unittest.TestCase):
         self.assertIn("**Available now**", readme)
         self.assertEqual(readme.count(build_index.START), 1)
 
-    def test_committed_tracks_table_matches_people(self):
-        """The 'Browse by track' table needs no network, so the committed one must be current."""
+    def test_committed_tracks_table_links_existing_pages(self):
+        """Every page the committed 'Browse by track' table links to exists.
+
+        The table is rebuilt by the directory workflow after a profile merges,
+        so a pull request that adds a page is not expected to update it.
+        """
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        block = readme.split(build_index.TRACKS_START)[1].split(build_index.TRACKS_END)[0].strip()
-        self.assertEqual(block, build_index.tracks_table(ROOT))
+        block = readme.split(build_index.TRACKS_START)[1].split(build_index.TRACKS_END)[0]
+        for link in re.findall(r"\]\((people/[^)]+\.md)\)", block):
+            self.assertTrue((ROOT / link).is_file(), link)
 
     def test_committed_readme_matches_people(self):
         """README.md has an empty directory while people/ holds no pages."""
