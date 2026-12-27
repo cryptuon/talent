@@ -3,7 +3,7 @@ github: palak0013
 name: Palak Singh
 headline: Python backend and AI engineering student building FastAPI, PostgreSQL, and RAG applications
 availability: open-to-offers
-open_to: full-time, internship, remote
+open_to: full-time
 work_mode: remote
 location: Kanpur, India
 timezone: UTC+5:30
@@ -14,7 +14,7 @@ links: https://github.com/palak0013, https://www.linkedin.com/in/palaksingh01
 
 ## What I can do for you
 
-I build and document Python backend APIs, PostgreSQL data models, and Retrieval-Augmented Generation (RAG) workflows for teams that need clean, testable services. I can help ship REST endpoints with FastAPI and SQLAlchemy, containerize apps with Docker, write Pytest test suites, and keep API and setup documentation accurate.
+I build and document Python backend APIs, PostgreSQL data models, and Retrieval-Augmented Generation (RAG) workflows for teams that need clean, testable services. I can help ship REST endpoints with FastAPI and SQLAlchemy, containerize apps with Docker, write Pytest test suites, and keep API and setup documentation accurate. I am open to full-time roles as well as remote internships.
 
 ## Proof of work
 
