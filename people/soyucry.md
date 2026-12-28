@@ -1,14 +1,16 @@
+---
 github: SoYuCry
 name: YuCry
 headline: Quant trading and prediction-market infrastructure engineer
-availability: open-to-collaboration
-open_to: open-source collaboration, contract
+availability: open-to-offers
+open_to: collaboration, contract
 work_mode: remote
 location: Shanghai, China
 timezone: UTC+8
 areas: Python, Rust, quantitative trading, prediction markets
-tracks: ai-agents, trading
+tracks: trading
 links: https://github.com/SoYuCry
+---
 
 ## What I can do for you
 
