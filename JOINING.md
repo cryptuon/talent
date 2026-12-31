@@ -41,9 +41,10 @@ Tracks are the kinds of work people get hired for, and each one has a `track:` l
 
 - One page per person, and you may only add or change your own. `github:` must be your username, and the file name must match it.
 - Up to 300 words, factual. No superlatives about yourself or others, no claims about clients or employers you can't share publicly, nothing confidential.
-- Links: up to three `https://` links (your site, LinkedIn, Google Scholar, a booking page and so on). No email addresses or phone numbers in the page (they attract scrapers; link a contact page instead), and no referral, affiliate, tracking or shortened links.
+- Links: up to three external `https://` links in the whole page, front matter and text together (your site, LinkedIn, Google Scholar, a booking page and so on). Links to your own cryptuon pull requests and issues, and to your GitHub profile, don't count toward the three; everything else does, including links to your own repositories. No email addresses or phone numbers in the page (they attract scrapers; link a contact page instead), and no referral, affiliate, tracking or shortened links.
 - You may state rates or say "rates on request".
 - `tracks:` is optional: one to three of the values above, each listed once. Any other value fails the check.
+- Markdown only: no raw HTML (no tags such as `<a>`, `<img>` or `<details>`, and no HTML comments).
 - Link at least one of your merged cryptuon pull requests.
 - No token, coin or NFT promotion, presales, airdrops, wallet addresses, trading signals or anything that reads as investment advice.
 
