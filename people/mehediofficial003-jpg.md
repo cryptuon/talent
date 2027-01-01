@@ -1,14 +1,15 @@
-| github | mehediofficial003-jpg |
-| --- | --- |
-| name | Mehedi Hasan Robiul |
-| headline | SEO Expert for small-business websites and Google visibility |
-| availability | open-to-offers |
-| open_to | contract, consulting |
-| work_mode | remote |
-| location | Dhaka, Bangladesh |
-| timezone | UTC+6 |
-| areas | Technical SEO, Local SEO, Google Business Profile, WordPress |
-| links | https://robiul.space |
+---
+github: mehediofficial003-jpg
+name: Mehedi Hasan Robiul
+headline: SEO Expert for small-business websites and Google visibility
+availability: open-to-offers
+open_to: contract, consulting
+work_mode: remote
+location: Dhaka, Bangladesh
+timezone: UTC+6
+areas: Technical SEO, Local SEO, Google Business Profile, WordPress
+links: https://robiul.space
+---
 
 ## What I can do for you
 
